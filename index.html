@@ -1,0 +1,591 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name='theme-color' content='#0c0e14'><title>Mahdi Haidar — Full-Stack Developer</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header class="site-header" id="siteHeader">
+    <div class="nav-container">
+      <!-- Logo -->
+      <a href="#top" class="brand-logo">
+        <span class="logo-code">&lt;/&gt;</span>
+        <span>Mahdi Haidar</span>
+      </a>
+
+      <!-- Desktop Nav Menu -->
+      <ul class="nav-menu">
+        <li><a href="#top" class="nav-link active">Home</a></li>
+        <li><a href="#about" class="nav-link">About</a></li>
+        <li><a href="#skills" class="nav-link">Skills</a></li>
+        <li><a href="#work" class="nav-link">Work</a></li>
+        <li class="nav-item-dropdown">
+          <span class="nav-link dropdown-toggle">
+            Pages
+            <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+              <path d="M6 9l6 6 6-6"></path>
+            </svg>
+          </span>
+          <ul class="dropdown-menu">
+            <li class="dropdown-item"><a href="#timeline">Education &amp; Journey</a></li>
+            <li class="dropdown-item"><a href="#architecture">Architecture &amp; Design</a></li>
+            <li class="dropdown-item"><a href="#additional">Additional Projects</a></li>
+            <li class="dropdown-item"><a href="#contact">Contact &amp; Hire</a></li>
+          </ul>
+        </li>
+      </ul>
+
+      <!-- Nav Actions -->
+      <div class="nav-actions">
+        <a href="#contact" class="cart-badge">
+          <span class="status-dot"></span>
+          <span>Open to Remote &amp; Relocation</span>
+        </a>
+
+        <!-- Sound FX Toggle -->
+        
+
+        <!-- Mobile Menu Toggle -->
+        <button class="mobile-toggle" id="mobileToggle" aria-label="Toggle navigation menu">
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Navigation Drawer -->
+  <div id="mobileNavDrawer" style="position: fixed; inset: 0; background: rgba(12,14,20,0.96); backdrop-filter: blur(20px); z-index: 1500; display: flex; flex-direction: column; padding: 2rem;">
+    <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 3rem;">
+      <a href="#top" class="brand-logo">
+        <span class="logo-code">&lt;/&gt;</span>
+        <span>Mahdi Haidar</span>
+      </a>
+      <button id="mobileCloseBtn" style="background: none; border: none; color: #ffffff; font-size: 1.8rem; cursor: pointer;">✕</button>
+    </div>
+    <ul style="list-style: none; display: flex; flex-direction: column; gap: 1.5rem; font-size: 1.3rem; font-weight: 600;">
+      <li><a href="#top" class="nav-link" style="color: #ffffff; text-decoration: none;">Home</a></li>
+      <li><a href="#about" class="nav-link" style="color: #ffffff; text-decoration: none;">About Me</a></li>
+      <li><a href="#skills" class="nav-link" style="color: #ffffff; text-decoration: none;">Technical Skills</a></li>
+      <li><a href="#work" class="nav-link" style="color: #ffffff; text-decoration: none;">Work</a></li>
+      <li><a href="#timeline" class="nav-link" style="color: #ffffff; text-decoration: none;">Education &amp; Journey</a></li>
+      <li><a href="#architecture" class="nav-link" style="color: #ffffff; text-decoration: none;">Architecture &amp; Design</a></li>
+      <li><a href="#additional" class="nav-link" style="color: #ffffff; text-decoration: none;">Additional Projects</a></li>
+      <li><a href="#contact" class="nav-link" style="color: #38bdf8; text-decoration: none;">Contact &amp; Hire</a></li>
+    </ul>
+  </div>
+
+  
+
+
+<header class="hero" id="top">
+<div class="ghost" aria-hidden="true">MAHDI</div>
+<div class="wrap">
+<div>
+<span class="pill">Open to full-stack roles · remote, Beirut or relocation</span>
+<h1><span class="ln"><span>Mahdi</span></span><span class="ln"><span>Haidar<span class="serif">.</span></span></span></h1>
+<p><b>Full-stack developer.</b> I build backends made of small services that talk to each other, and React interfaces that make them easy to use.</p>
+<div class="cta"><a class="btn fill" href="#work">See my work</a><a class="btn" href="#contact">Contact me</a><a class="btn cvbtn" href="assets/Mahdi_Haidar_CV.pdf" download="Mahdi_Haidar_CV.pdf"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg><span>Download CV</span></a></div><div class="icons"><a class="ib" href="https://github.com/haidarmahdi099" aria-label="GitHub" target="_blank" rel="noopener"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg></a><a class="ib" href="https://www.linkedin.com/in/mahdi-haidar-16097842b" aria-label="LinkedIn" target="_blank" rel="noopener"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg></a><a class="ib" href="https://wa.me/96181667420" aria-label="WhatsApp" target="_blank" rel="noopener"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg></a><a class="ib" href="tel:+96181667420" aria-label="Call +961 81 667 420"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg></a><a class="ib" href="mailto:mahdi.haidar2026@outlook.com" aria-label="Email"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg></a></div>
+<div class="stat"><div><b data-n="8">8</b><span>microservices in one platform</span></div><div><b data-n="7">7</b><span>microservices in my chess backend</span></div><div><b data-n="2026">2026</b><span>B.Sc. Computer Science</span></div></div>
+</div>
+<div class="botw">
+<div class="vid"><canvas id="bc" role="img" aria-label="3D robot assistant"></canvas><button id="snd" type="button">Hear my intro</button></div>
+<p class="say" id="say" aria-live="off"></p>
+</div>
+</div>
+</header>
+<div class="marq" aria-hidden="true"><div><span>ASP.NET Core</span><span>React</span><span>Kafka</span><span>Docker</span><span>Microservices</span><span>SignalR</span><span>PostgreSQL</span><span>Redis</span><span>Flutter</span><span>YARP</span><span>Clean architecture</span><span>ASP.NET Core</span><span>React</span><span>Kafka</span><span>Docker</span><span>Microservices</span><span>SignalR</span><span>PostgreSQL</span><span>Redis</span><span>Flutter</span><span>YARP</span><span>Clean architecture</span></div></div>
+<div id="pg"></div>
+
+<section id="about"><div class="wrap about">
+<div>
+<h2>Hi, I'm Mahdi<i>.</i></h2>
+<p>I'm a junior full-stack developer in Lebanon. I like the part of software that sits between the screen and the database: APIs, queues, and the rules that keep data correct.</p>
+<p class="mute">Recently I've built a chess platform and an e-commerce system as independent ASP.NET Core services behind an API gateway, connected with Apache Kafka. I'm looking for a junior role where I can ship real features from day one.</p>
+<ul class="facts"><li><span>Based in</span><span>Lebanon</span></li><li><span>Open to</span><span>Remote, Beirut, relocation</span></li><li><span>Education</span><span>B.Sc. Computer Science, 2026</span></li><li><span>Languages</span><span>Arabic, English, French</span></li><li><span>Learning now</span><span>TypeScript, Node.js, Jest</span></li></ul><div class="cta" style="margin-top:22px"><a class="btn cvbtn" href="assets/Mahdi_Haidar_CV.pdf" download="Mahdi_Haidar_CV.pdf"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg><span>Download CV</span></a></div>
+</div>
+<div class="lan">
+<div class="strap"></div><div class="clip"></div>
+<button class="card" id="card" type="button" aria-label="Developer ID card. Press to flip.">
+<span class="in" style="display:block">
+<span class="face"><span class="top">Developer ID</span><img src="assets/img/developer-id.jpg" alt="Mahdi Haidar"><h3>Mahdi Haidar</h3><span class="role">Full-Stack Developer</span><span class="bar"></span><span class="id">MH-0001 · CLASS OF 2026</span></span>
+<span class="face back"><h4>What I am</h4><ul><li>Full-stack developer</li><li>Microservices builder</li><li>Kafka and Docker learner</li><li>Clean-code minded</li><li>Ready to ship</li></ul></span>
+</span>
+</button>
+<p class="hint">Tap the card to flip it</p>
+</div>
+</div></section>
+
+<section id="skills"><div class="wrap">
+<h2>Skills<i>.</i></h2>
+<div class="chips" id="chips" role="group" aria-label="Filter skills"></div>
+<div class="table" id="table"></div>
+</div></section>
+
+<section id="work"><div class="wrap">
+<h2>Things I've <i>built</i>.</h2>
+<article class="proj"><div class="n">1</div><div><h3>Chess Platform</h3><div class="st">.NET 10 · C# · SignalR · PostgreSQL · Kafka · Redis · YARP · Docker · React 19 · TypeScript · Playwright</div><ul>
+<li>Architected seven .NET 10 microservices (Identity, Game, Realtime, Puzzle, Rating, Analysis, Tournament) behind a YARP API Gateway with clean architecture, PostgreSQL, and JWT authentication with refresh tokens.</li>
+<li>Implemented server-authoritative real-time gameplay over SignalR with a Redis backplane: move validation, clocks, resign/draw/rematch, spectators, in-game chat, and presence with optimistic concurrency; added matchmaking, friend challenges, and tournaments with automated pairings and standings.</li>
+<li>Connected services via Apache Kafka with the transactional outbox pattern and idempotent consumers to update Elo ratings, leaderboards, and tournaments; added a Lichess-seeded puzzle service and Stockfish game analysis.</li>
+<li>Built a React 19 + TypeScript frontend (Vite, Tailwind, TanStack Router/Query) with 2D and Three.js 3D boards; containerized everything with Docker Compose and added unit, integration, and Playwright E2E tests.</li></ul><div class="tg"><span>.NET 10</span><span>C#</span><span>SignalR</span><span>PostgreSQL</span><span>Kafka</span><span>Redis</span><span>YARP</span><span>Docker</span><span>React 19</span><span>TypeScript</span><span>Playwright</span></div><a class="vc" href="https://github.com/haidarmahdi099/Online-Chess-Platform" target="_blank" rel="noopener" aria-label="View code for Chess Platform on GitHub"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg> View code</a><button type="button" class="vc demo" data-demo="chess" data-title="Chess Platform" aria-label="Watch demo of Chess Platform"><svg class="ic" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg> Watch demo</button></div></article>
+<article class="proj"><div class="n">2</div><div><h3>E-Commerce Microservices</h3><div class="st">ASP.NET Core (.NET 10) · SQL Server · Redis · Kafka · Docker · React</div><ul>
+<li>Eight services: Product, Inventory, Order, Identity, Basket, Payment, Notification and an AI Assistant.</li>
+<li>Checkout runs as a chain of events: Basket, Order, Inventory, Payment, Notification, secured with JWT behind one gateway.</li>
+<li>A locally hosted shopping assistant on Ollama, and the whole backend runs with Docker Compose.</li></ul><div class="tg"><span>ASP.NET Core</span><span>SQL Server</span><span>Redis</span><span>Kafka</span><span>Docker</span><span>Ollama</span></div><a class="vc" href="https://github.com/haidarmahdi099/Full-stack-Ecommerce-Microservices" target="_blank" rel="noopener" aria-label="View code for E-Commerce Microservices on GitHub"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg> View code</a><button type="button" class="vc demo" data-demo="ecom" data-title="E-Commerce Microservices" aria-label="Watch demo of E-Commerce Microservices"><svg class="ic" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg> Watch demo</button></div></article>
+<article class="proj"><div class="n">3</div><div><h3>Task Management System</h3><div class="st">PHP · MySQL · jQuery · Ajax</div><ul>
+<li>Role-based access, live task updates and in-app notifications without page reloads.</li></ul><div class="tg"><span>PHP</span><span>MySQL</span><span>jQuery</span><span>Ajax</span></div><a class="vc" href="https://github.com/haidarmahdi099/Task-Management-System" target="_blank" rel="noopener" aria-label="View code for Task Management System on GitHub"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg> View code</a><button type="button" class="vc demo" data-demo="task" data-title="Task Management System" aria-label="Watch demo of Task Management System"><svg class="ic" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg> Watch demo</button></div></article>
+<article class="proj"><div class="n">4</div><div><h3>Movie Library App</h3><div class="st">React.js · REST API · CSS3</div><ul>
+<li>Searches, browses and shows movie details from a REST API in a responsive React interface.</li>
+<li>Reusable components and managed state for smooth navigation between search results and detail views.</li>
+<li>Efficient API request handling keeps the UI responsive while data is fetched and rendered.</li></ul><div class="tg"><span>React.js</span><span>REST API</span><span>CSS3</span></div><a class="vc" href="https://github.com/haidarmahdi099/Movie-List-App" target="_blank" rel="noopener" aria-label="View code for Movie Library App on GitHub"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg> View code</a><button type="button" class="vc demo" data-demo="movie" data-title="Movie Library App" aria-label="Watch demo of Movie Library App"><svg class="ic" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg> Watch demo</button></div></article>
+<div class="more">
+<div><b>Restaurant CMS</b><span>PHP, MySQL, Bootstrap, session auth</span></div>
+<div><b>Google Books Library</b><span>React Hooks, Context API, memoized requests</span></div>
+<div><b>Academic Project Repository</b><span>ASP.NET MVC, SQL Server, role-based access</span></div>
+<div><b>Hospital Management System</b><span>Java Swing, JDBC, SQL Server triggers</span></div>
+<div><b>Enterprise Network Lab</b><span>Cisco Packet Tracer: RIP, OSPF, STP, DHCP, DNS</span></div>
+<div><b>Algorithm Visualizers</b><span>Dijkstra in C#, CPU scheduler in C</span></div>
+</div>
+</div></section>
+
+
+
+<section class="timeline-section" id="timeline">
+      <div class="section-container">
+        
+        <div class="reveal-fade" style="text-align: center; max-width: 600px; margin: 0 auto 3rem;">
+          <div class="section-label" style="justify-content: center;">
+            <span class="slash">/</span> EDUCATION &amp; JOURNEY
+          </div>
+          <h2 class="section-title">Academic &amp; Engineering Track Record</h2>
+        </div>
+
+        <div class="timeline-container" id="timelineContainer">
+          <!-- Animated vertical fill track -->
+          <div class="timeline-track">
+            <div class="timeline-track-fill" id="timelineTrackFill"></div>
+          </div>
+
+          <!-- Timeline item 1: University Degree -->
+          <div class="timeline-item reveal-fade">
+            <div class="timeline-dot"></div>
+            <div class="timeline-card">
+              <div class="timeline-header">
+                <h3 class="timeline-role">B.Sc. in Computer Science</h3>
+                <span class="timeline-period">Graduated: August 2026</span>
+              </div>
+              <div class="timeline-company">Lebanese University, Faculty of Science • Lebanon</div>
+              <p class="timeline-text">
+                Rigorous computer science curriculum emphasizing software architecture, algorithms, data structures, relational database systems, and computer networks.
+              </p>
+              <ul class="timeline-bullets">
+                <li>Graduated with comprehensive foundation in discrete mathematics, object-oriented design, operating systems, and network protocols.</li>
+                <li>Applied theory to practical full-stack projects using modern industry stacks (C#, Java, React, PHP).</li>
+              </ul>
+            </div>
+          </div>
+
+          <!-- Timeline item 2: ECommerce Microservices -->
+          <div class="timeline-item reveal-fade delay-1">
+            <div class="timeline-dot"></div>
+            <div class="timeline-card">
+              <div class="timeline-header">
+                <h3 class="timeline-role">Microservices Architecture &amp; Event Streaming</h3>
+                <span class="timeline-period">2025 — 2026</span>
+              </div>
+              <div class="timeline-company">Independent Software Engineering • Microservices Deep Dive</div>
+              <p class="timeline-text">
+                Spearheaded the development of an enterprise-grade 8-microservice eCommerce ecosystem using .NET 10 and Apache Kafka.
+              </p>
+              <ul class="timeline-bullets">
+                <li>Designed asynchronous checkout workflow: Basket &rarr; Order &rarr; Inventory &rarr; Payment &rarr; Notification via Kafka event stream.</li>
+                <li>Integrated local Ollama LLM AI shopping assistant to deliver grounded responses without external API recurring costs.</li>
+                <li>Orchestrated full environment with Docker Compose (SQL Server, Redis, Kafka, and microservices).</li>
+              </ul>
+            </div>
+          </div>
+
+          <!-- Timeline item 3: Full Stack Web & Mobile -->
+          <div class="timeline-item reveal-fade delay-2">
+            <div class="timeline-dot"></div>
+            <div class="timeline-card">
+              <div class="timeline-header">
+                <h3 class="timeline-role">Full-Stack Web &amp; Mobile Development</h3>
+                <span class="timeline-period">2024 — 2025</span>
+              </div>
+              <div class="timeline-company">Software Engineering Projects &amp; Agile Workflows</div>
+              <p class="timeline-text">
+                Engineered production-quality applications using React, PHP/MySQL, and Flutter with Agile/Scrum and Jira project tracking.
+              </p>
+              <ul class="timeline-bullets">
+                <li>Delivered responsive Task Management System and Restaurant CMS with role-based access control and async Ajax.</li>
+                <li>Built mobile solutions with Flutter and Android (Java) with clean separation of concerns and RESTful backend APIs.</li>
+              </ul>
+            </div>
+          </div>
+
+          <!-- Timeline item 4: Systems & Networks Lab -->
+          <div class="timeline-item reveal-fade delay-3">
+            <div class="timeline-dot"></div>
+            <div class="timeline-card">
+              <div class="timeline-header">
+                <h3 class="timeline-role">Networking &amp; Algorithm Engineering</h3>
+                <span class="timeline-period">2023 — 2024</span>
+              </div>
+              <div class="timeline-company">Computer Science Laboratories • Systems Engineering</div>
+              <p class="timeline-text">
+                Configured simulated enterprise networks and implemented foundational computer science algorithms from scratch.
+              </p>
+              <ul class="timeline-bullets">
+                <li>Configured RIP/OSPF routing, STP, DHCP, and DNS on Ubuntu Linux in Cisco Packet Tracer.</li>
+                <li>Developed Dijkstra's shortest path visualizer with priority queues in C# and CPU process scheduling simulator in C.</li>
+              </ul>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         SECTION 6: ARCHITECTURE & DESIGN PRINCIPLES
+         ==================================================================== -->
+    <section class="services-section" id="architecture">
+      <div class="section-container">
+        
+        <div class="reveal-fade">
+          <div class="section-label">
+            <span class="slash">/</span> ARCHITECTURE &amp; PRINCIPLES
+          </div>
+          <h2 class="section-title">Clean Code &amp; Architectural Focus</h2>
+          <p style="color: #94a3b8; margin-top: 0.5rem; max-width: 580px;">
+            Writing maintainable, decoupled code that scales smoothly from development to containerized production.
+          </p>
+        </div>
+
+        <div class="services-grid">
+          <!-- Principle 1 -->
+          <div class="service-card reveal-fade">
+            <span class="service-number">01 // CODE QUALITY</span>
+            <h3 class="service-title">SOLID &amp; Clean Architecture</h3>
+            <p class="service-text">
+              Committed to Single Responsibility, Open-Closed, Liskov Substitution, Interface Segregation, and Dependency Inversion.
+            </p>
+            <ul class="service-items">
+              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg> Modular separation of business domain from infrastructure</li>
+              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg> Testable, extensible, and clean codebases</li>
+            </ul>
+          </div>
+
+          <!-- Principle 2 -->
+          <div class="service-card reveal-fade delay-1">
+            <span class="service-number">02 // DISTRIBUTED SYSTEMS</span>
+            <h3 class="service-title">Event-Driven Architecture with Kafka</h3>
+            <p class="service-text">
+              Decoupling microservice boundaries via asynchronous event streams to prevent cascading failures and guarantee event delivery.
+            </p>
+            <ul class="service-items">
+              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg> Asynchronous pub/sub topic messaging</li>
+              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg> Fault-isolated checkout workflows with YARP Gateway</li>
+            </ul>
+          </div>
+
+          <!-- Principle 3 -->
+          <div class="service-card reveal-fade delay-2">
+            <span class="service-number">03 // DEVOPS &amp; CONTAINERS</span>
+            <h3 class="service-title">Docker Compose &amp; Local AI</h3>
+            <p class="service-text">
+              Creating consistent, repeatable multi-container deployments and integrating local LLM inference engines with zero third-party API costs.
+            </p>
+            <ul class="service-items">
+              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg> Containerized SQL Server, Redis, Kafka &amp; APIs</li>
+              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg> Ollama AI assistant integration with product grounding</li>
+            </ul>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         SECTION 7: ADDITIONAL PROJECTS & LANGUAGES
+         ==================================================================== -->
+    <section class="testimonials-section" id="additional">
+      <div class="section-container">
+        
+        <div class="reveal-fade" style="text-align: center; max-width: 600px; margin: 0 auto 3rem;">
+          <div class="section-label" style="justify-content: center;">
+            <span class="slash">/</span> ADDITIONAL HIGHLIGHTS
+          </div>
+          <h2 class="section-title">Additional Projects &amp; Spoken Languages</h2>
+        </div>
+
+        <div class="testimonials-grid">
+          <!-- Additional Project 1 -->
+          <div class="testimonial-card reveal-fade">
+            <div style="font-size: 0.8rem; font-weight: 700; color: #38bdf8; text-transform: uppercase; margin-bottom: 0.75rem;">
+              Cisco Packet Tracer • Ubuntu Linux
+            </div>
+            <h3 style="font-size: 1.25rem; font-weight: 700; color: #ffffff; margin-bottom: 0.75rem;">Enterprise Network Lab</h3>
+            <p class="testimonial-quote" style="font-style: normal; color: #94a3b8;">
+              Configured RIP/OSPF routing protocols, Spanning Tree Protocol (STP), and DHCP/DNS services on Ubuntu Linux within a simulated enterprise network environment.
+            </p>
+            <div class="project-tags">
+              <span class="tech-tag">Networking</span>
+              <span class="tech-tag">OSPF/RIP</span>
+              <span class="tech-tag">Linux</span>
+            </div>
+          </div>
+
+          <!-- Additional Project 2 -->
+          <div class="testimonial-card reveal-fade delay-1">
+            <div style="font-size: 0.8rem; font-weight: 700; color: #38bdf8; text-transform: uppercase; margin-bottom: 0.75rem;">
+              Java • Java Swing • JDBC
+            </div>
+            <h3 style="font-size: 1.25rem; font-weight: 700; color: #ffffff; margin-bottom: 0.75rem;">Hospital Management System</h3>
+            <p class="testimonial-quote" style="font-style: normal; color: #94a3b8;">
+              Desktop application for patient records, appointments, billing, and inventory with multi-user concurrent access, utilizing SQL Server stored procedures and triggers.
+            </p>
+            <div class="project-tags">
+              <span class="tech-tag">Java Swing</span>
+              <span class="tech-tag">SQL Server</span>
+              <span class="tech-tag">JDBC</span>
+            </div>
+          </div>
+
+          <!-- Spoken Languages Card -->
+          <div class="testimonial-card reveal-fade delay-2">
+            <div style="font-size: 0.8rem; font-weight: 700; color: #10b981; text-transform: uppercase; margin-bottom: 0.75rem;">
+              Communication &amp; Global Collaboration
+            </div>
+            <h3 style="font-size: 1.25rem; font-weight: 700; color: #ffffff; margin-bottom: 0.75rem;">Spoken Languages</h3>
+            <ul style="list-style: none; display: flex; flex-direction: column; gap: 0.75rem; margin-top: 0.5rem;">
+              <li style="color: #cbd5e1; display: flex; justify-content: space-between; font-size: 0.95rem;">
+                <strong>Arabic</strong>
+                <span style="color: #10b981; font-weight: 600;">Native</span>
+              </li>
+              <li style="color: #cbd5e1; display: flex; justify-content: space-between; font-size: 0.95rem;">
+                <strong>English</strong>
+                <span style="color: #38bdf8; font-weight: 600;">Professional Working</span>
+              </li>
+              <li style="color: #cbd5e1; display: flex; justify-content: space-between; font-size: 0.95rem;">
+                <strong>French</strong>
+                <span style="color: #94a3b8; font-weight: 600;">Elementary</span>
+              </li>
+            </ul>
+            <div style="margin-top: 1.5rem; padding-top: 1rem; border-top: 1px solid rgba(255,255,255,0.08); font-size: 0.85rem; color: #94a3b8;">
+              Ready for international remote teams or relocation.
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         SECTION 8: GET IN TOUCH / CONTACT
+         ==================================================================== -->
+    <section class="contact-section" id="contact">
+      <div class="section-container">
+        
+        <div class="reveal-fade">
+          <div class="section-label">
+            <span class="slash">/</span> GET IN TOUCH
+          </div>
+          <h2 class="section-title">Let's Connect &amp; Build Real Features</h2>
+          <p style="color: #94a3b8; margin-top: 0.5rem; max-width: 550px;">
+            Actively looking for a full-stack role—remote worldwide or based in Beirut, Lebanon. Ready to ship real features from day one!
+          </p>
+        </div>
+
+        <div class="contact-grid">
+          
+          <!-- Left Info Column -->
+          <div class="contact-info-col reveal-fade">
+            <div class="availability-card">
+              <span class="status-dot"></span>
+              <span>Available for Full-Stack Roles (Remote &amp; Relocation)</span>
+            </div>
+
+            <div class="contact-details-list">
+              <!-- Detail 1: Email -->
+              <div class="contact-detail-item">
+                <div class="contact-icon-box">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+                </div>
+                <div class="contact-detail-text">
+                  <h4>DIRECT EMAIL</h4>
+                  <p>mahdi.haidar2026@outlook.com</p>
+                  <button class="copy-email-btn" id="copyEmailBtn">Copy Email Address</button>
+                </div>
+              </div>
+
+              <!-- Detail 2: Phone -->
+              <div class="contact-detail-item">
+                <div class="contact-icon-box">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                </div>
+                <div class="contact-detail-text">
+                  <h4>PHONE &amp; WHATSAPP</h4>
+                  <p>+961 81 667 420</p>
+                  <button class="copy-email-btn" id="copyPhoneBtn">Copy Phone Number</button>
+                </div>
+              </div>
+
+              <!-- Detail 3: Location -->
+              <div class="contact-detail-item">
+                <div class="contact-icon-box">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+                </div>
+                <div class="contact-detail-text">
+                  <h4>LOCATION &amp; MOBILITY</h4>
+                  <p>Lebanon (UTC+2 / UTC+3)</p>
+                  <span style="font-size: 0.82rem; color: #10b981; font-weight: 500;">Open to Remote Worldwide &amp; Relocation</span>
+                </div>
+              </div>
+
+              <!-- Detail 4: Profiles -->
+              <div class="contact-detail-item">
+                <div class="contact-icon-box">
+                  <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z"/></svg>
+                </div>
+                <div class="contact-detail-text">
+                  <h4>ONLINE PROFILES</h4>
+                  <div style="display: flex; gap: 0.6rem; margin-top: 0.35rem; flex-wrap: wrap;">
+                    <a href="https://github.com/haidarmahdi099" target="_blank" rel="noreferrer" class="copy-email-btn" style="text-decoration: none; display: inline-flex; align-items: center; gap: 0.4rem; padding: 0.4rem 0.85rem; background: rgba(37,99,235,0.15); border-color: rgba(37,99,235,0.4); color: #ffffff;">
+                      <span>GitHub</span>
+                      <span>↗</span>
+                    </a>
+                    <a href="https://www.linkedin.com/in/mahdi-haidar-16097842b" target="_blank" rel="noreferrer" class="copy-email-btn" style="text-decoration: none; display: inline-flex; align-items: center; gap: 0.4rem; padding: 0.4rem 0.85rem; background: rgba(37,99,235,0.15); border-color: rgba(37,99,235,0.4); color: #ffffff;">
+                      <span>LinkedIn</span>
+                      <span>↗</span>
+                    </a>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right Contact Form -->
+          <div class="contact-form-card reveal-fade delay-1">
+            <form id="contactForm" action="https://formsubmit.co/mahdi.haidar2026@outlook.com" method="POST">
+              <!-- FormSubmit Configuration -->
+              <input type="hidden" name="_subject" id="formSubjectHidden" value="New Portfolio Message for Mahdi Haidar" />
+              <input type="hidden" name="_captcha" value="false" />
+              <input type="hidden" name="_template" value="table" />
+
+              <div class="form-group-row">
+                <div class="form-group">
+                  <label class="form-label" for="contactName">Your Name *</label>
+                  <input type="text" name="name" id="contactName" class="form-input" placeholder="e.g. Alex Morgan" required />
+                </div>
+                <div class="form-group">
+                  <label class="form-label" for="contactEmail">Email Address *</label>
+                  <input type="email" name="email" id="contactEmail" class="form-input" placeholder="alex@company.com" required />
+                </div>
+              </div>
+
+              <div class="form-group-row">
+                <div class="form-group">
+                  <label class="form-label" for="contactSubject">Opportunity Type *</label>
+                  <input type="text" name="opportunity_type" id="contactSubject" class="form-input" required placeholder="e.g. Full-Stack Developer, Backend Role, Interview" />
+                </div>
+                <div class="form-group">
+                  <label class="form-label" for="contactBudget">Work Arrangement</label>
+                  <select name="work_arrangement" id="contactBudget" class="form-select">
+                    <option value="Remote">Remote</option>
+                    <option value="On-Site / Beirut">On-Site (Beirut, Lebanon)</option>
+                    <option value="Relocation">Relocation Opportunity</option>
+                    <option value="Contract">Freelance / Contract</option>
+                  </select>
+                </div>
+              </div>
+
+              <div class="form-group">
+                <label class="form-label" for="contactMessage">Message *</label>
+                <textarea name="message" id="contactMessage" class="form-textarea" placeholder="Hello Mahdi, we reviewed your microservices and React projects and would like to discuss an opportunity..." required></textarea>
+              </div>
+
+              <button type="submit" class="submit-btn" id="contactSubmitBtn">
+                <span>Send Message</span>
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <line x1="22" y1="2" x2="11" y2="13"></line>
+                  <polygon points="22 2 15 22 11 13 2 9 22 2"></polygon>
+                </svg>
+              </button>
+            </form>
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+  </main>
+
+  <!-- ====================================================================
+       SITE FOOTER (Matching Image 1 Aesthetic)
+       ==================================================================== -->
+  <footer class="site-footer">
+    <div class="section-container">
+      <div class="footer-top">
+        <a href="#top" class="brand-logo">
+          <span class="logo-code">&lt;/&gt;</span>
+          <span>Mahdi Haidar</span>
+        </a>
+        <ul class="footer-nav">
+          <li><a href="#top">Home</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#work">Projects</a></li>
+          <li><a href="#timeline">Journey</a></li>
+          <li><a href="#contact">Contact</a></li>
+          <li><a href="https://github.com/haidarmahdi099" target="_blank" rel="noreferrer" style="color: #38bdf8;">GitHub ↗</a></li>
+          <li><a href="https://www.linkedin.com/in/mahdi-haidar-16097842b" target="_blank" rel="noreferrer" style="color: #60a5fa;">LinkedIn ↗</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-bottom">
+        <p class="copyright-text">
+          &copy; 2026 Mahdi Haidar. All rights reserved. B.Sc. in Computer Science — Lebanese University.
+        </p>
+        <button class="back-to-top-btn" id="backToTopBtn">
+          <span>Back to Top</span>
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+            <polyline points="18 15 12 9 6 15"></polyline>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ====================================================================
+       INTERACTIVE MODALS
+       ==================================================================== -->
+  <!-- Project Architecture Case Study Modal -->
+  
+<div class="toast-container" id="toastContainer"></div>
+
+
+<a class="fab" href="https://wa.me/96181667420" target="_blank" rel="noopener" aria-label="Chat on WhatsApp"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg></a>
+<script src="js/skills.js" defer></script>
+<script src="js/reveal.js" defer></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/three@0.128.0/examples/js/loaders/GLTFLoader.js"></script>
+<script src="js/avatar-intro.js" defer></script>
+<script src="js/effects.js" defer></script>
+
+<script src="js/cv.js" defer></script>
+<script src="js/main.js" defer></script>
+
+
+
+
+<div class="dm" id="dm" hidden role="dialog" aria-modal="true" aria-label="Project demo"><div class="dmb"><button type="button" class="dmx" id="dmx" aria-label="Close demo">&times;</button><div class="dmt" id="dmt"></div><video id="dv" controls playsinline preload="none"></video></div></div>
+<script src="js/demo-modal.js" defer></script>
+</body>
+</html>

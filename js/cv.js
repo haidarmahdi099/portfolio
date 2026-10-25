@@ -1,0 +1,1 @@
+(function(){document.querySelectorAll(".cvbtn").forEach(function(b){b.addEventListener("click",function(){var l=b.querySelector("span");if(!l)return;var o=l.textContent;l.textContent="Downloading…";setTimeout(function(){l.textContent=o},2200)})})})();
